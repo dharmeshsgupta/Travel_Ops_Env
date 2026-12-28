@@ -1,6 +1,6 @@
 # TravelOpsEnv
 
-Enterprise-grade Reinforcement Learning (RL) environment for evaluating and training Level 2 Customer Support Agents. 
+Enterprise-grade Reinforcement Learning (RL) environment for a evaluating and training Level 2 Customer Support Agents. 
 
 TravelOpsEnv is designed as a robust mock environment for AI agents, specifically built to handle multi-turn interactions, tool resilience testing, and complex logic resolution. It is perfect for hackathons and advanced agentic testing (such as PPO/DPO pipelines).
 
