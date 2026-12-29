@@ -4,6 +4,7 @@ Enterprise-grade Reinforcement Learning (RL) environment for a evaluating and tr
 
 TravelOpsEnv is designed as a robust mock environment for AI agents, specifically built to handle multi-turn interactions, tool resilience testing, and complex logic resolution. It is perfect for hackathons and advanced agentic testing (such as PPO/DPO pipelines).
 
+---
 ## Key Features
 
 - **Complex Customer Support Scenarios:** Simulate real-world travel support operations, including handling flight delays, fetching booking details, and processing refunds.
